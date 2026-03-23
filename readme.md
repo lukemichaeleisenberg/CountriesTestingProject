@@ -28,6 +28,6 @@ To run headlessly
 
 There are two tests, api.cy.js and ui.cy.js.
 
-ui.cy.js - tests an individual country's details display page works and displays the expected data. To maintain separation of concerns, we are mocking the response we get from the backend. Note that depending on the use case for the test we may want to pull data from the actual API.
+ui.cy.js - tests an individual country's details display page works and displays the expected data. To maintain separation of concerns, we are mocking the response we get from the backend.
 
-api.cy.js - tests that we get the expected fields and output from the backend for the GraphQL query that we use on the frontend page.
+api.cy.js - tests the GraphQL query that we use in frontend to ensure that we get the expected data.
