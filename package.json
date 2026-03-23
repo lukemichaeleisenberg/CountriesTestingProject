@@ -1,0 +1,19 @@
+{
+  "name": "lukeeisenberggroup1001project",
+  "version": "1.0.0",
+  "description": "A sample test project for Group 1001.",
+  "license": "ISC",
+  "author": "Luke Eisenberg",
+  "type": "commonjs",
+  "main": "index.js",
+  "engines": {
+    "node": ">=25.8.1"
+  },
+  "scripts": {
+    "cy:open": "npx cypress open",
+    "cy:run": "npx cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^15.12.0"
+  }
+}
