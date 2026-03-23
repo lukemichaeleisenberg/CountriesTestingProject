@@ -5,19 +5,23 @@ This repository contains a UI and an API test to validate:
 
 #### Requirements
 node v25.8.1
+
 npm 11.11.0
 
 #### Setup
 
 `cd` into the repository and then
+
 `npm install`
 
 #### Run
 
 To run in the Cypress UI
+
 `npm run cy:open`
 
 To run headlessly
+
 `npm run cy:run`
 
 #### Tests
